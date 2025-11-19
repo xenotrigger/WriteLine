@@ -1,0 +1,15 @@
+C:\Users\ndsto\Documents\Projects\WriteLine\bin\Debug\net9.0\WriteLine.exe
+C:\Users\ndsto\Documents\Projects\WriteLine\bin\Debug\net9.0\WriteLine.deps.json
+C:\Users\ndsto\Documents\Projects\WriteLine\bin\Debug\net9.0\WriteLine.runtimeconfig.json
+C:\Users\ndsto\Documents\Projects\WriteLine\bin\Debug\net9.0\WriteLine.dll
+C:\Users\ndsto\Documents\Projects\WriteLine\bin\Debug\net9.0\WriteLine.pdb
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.AssemblyInfoInputs.cache
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.AssemblyInfo.cs
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.csproj.CoreCompileInputs.cache
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.sourcelink.json
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.dll
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\refint\WriteLine.dll
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.pdb
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\WriteLine.genruntimeconfig.cache
+C:\Users\ndsto\Documents\Projects\WriteLine\obj\Debug\net9.0\ref\WriteLine.dll
